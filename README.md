@@ -8,7 +8,7 @@ Full-stack developer (.NET/Angular) focused on AI tooling — MCP servers, agent
 - **Enterprise delivery**: 14 months as sole developer building an enterprise platform for a medical device manufacturer (Printpack Medical).
 - **Open to remote** roles — Mexico, Pacific Time (UTC-8 / UTC-7 DST).
 
-Portfolio: **[erik-beltran.dev](https://erik-beltran.dev)**
+Portfolio: **[landing-kappa-ecru.vercel.app](https://landing-kappa-ecru.vercel.app)**
 
 ---
 
@@ -74,4 +74,4 @@ Full-Stack / AI tooling roles — remote (Mexico · Pacific Time: UTC-8 / UTC-7 
 ---
 
 ## Connect
-[Portfolio](https://erik-beltran.dev) · [LinkedIn](https://www.linkedin.com/in/erik-beltran-dev/) · [Email](mailto:beltraberik@gmail.com)
+[Portfolio](https://landing-kappa-ecru.vercel.app) · [LinkedIn](https://www.linkedin.com/in/erik-beltran-dev/) · [Email](mailto:beltraberik@gmail.com)
