@@ -1,12 +1,12 @@
 # Erik Beltran
 
-**Full-Stack Software Engineer — .NET, Angular, TypeScript · AI tooling: MCP servers, LLM evals**
+**Software Engineer — AI tools for everyday people · .NET, TypeScript, Go · MCP servers**
 
 Tijuana, Baja California, Mexico · Pacific Time (UTC-8) · Spanish (native) · English (B2)
 
-I build software end to end, and I work at the seam between traditional systems and AI.
+I build AI tools for everyday people — tools you can run on your own hardware and actually understand. I'm a software engineer in Tijuana: .NET, TypeScript, Go and MCP servers, tested and documented in the open.
 
-**Portfolio:** https://landing-kappa-ecru.vercel.app · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
+**Portfolio:** https://erik-beltran.vercel.app · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
 
 ---
 
@@ -40,4 +40,4 @@ Go CLI to manage AI coding tools: providers, models, agents, MCP servers, routin
 
 ## Looking for
 
-Remote software engineering and AI-tooling roles — US, Mexico and LATAM · Pacific Time.
+Remote software engineering roles building AI tools people can run themselves — applied AI, AI tooling, full-stack .NET/TypeScript. US, Mexico and LATAM · Pacific Time.
