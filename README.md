@@ -1,77 +1,43 @@
 # Erik Beltran
 
-**Full-Stack Developer · .NET & Angular · AI tooling**
+**Full-Stack Software Engineer — .NET, Angular, TypeScript · AI tooling: MCP servers, LLM evals**
 
-Full-stack developer (.NET/Angular) focused on AI tooling — MCP servers, agent automation, and context/memory infrastructure for LLMs. I build products end-to-end and ship developer tooling in the open.
+Tijuana, Baja California, Mexico · Pacific Time (UTC-8) · Spanish (native) · English (B2)
 
-- **Open source**: snapmcp — published on npm + ghcr.io with multi-OS CI.
-- **Enterprise delivery**: 14 months as sole developer building an enterprise platform for a medical device manufacturer (Printpack Medical).
-- **Open to remote** roles — Mexico, Pacific Time (UTC-8 / UTC-7 DST).
+I build software end to end, and I work at the seam between traditional systems and AI.
 
-Portfolio: **[landing-kappa-ecru.vercel.app](https://landing-kappa-ecru.vercel.app)**
+**Portfolio:** https://landing-kappa-ecru.vercel.app · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
 
 ---
 
-## Featured Projects
+## Open source
 
-### [snapmcp](https://github.com/reeinharddd/snapmcp) — MCP server (public)
-All-in-one MCP server for visual captures. 13 tools via Playwright — terminal, code, browser, markdown, diffs, HTML, PDF, GIF. Published on npm and ghcr.io with multi-platform CI/CD (Linux, macOS, Windows). 319 tests.
+### [snapmcp](https://github.com/reeinharddd/snapmcp) — the visual documentation MCP server
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-64748B?style=flat-square&logo=bun&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-64748B?style=flat-square&logo=playwright&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-64748B?style=flat-square&logo=docker&logoColor=white)
-![319 tests](https://img.shields.io/badge/319_tests-3178C6?style=flat-square)
+14 MCP tools that turn code, terminal sessions, browser pages, diffs, PDFs, diagrams and documents into saved visual artifacts for AI agents. TypeScript · Bun · Playwright · Docker.
 
-### maestro — AI infrastructure CLI (private · in development)
-Go CLI to manage AI coding tools: providers, models, agents, MCP servers, routing rules, and credentials. 35 commands across 18 internal packages, SQLite-backed with bidirectional config sync.
+[![npm](https://img.shields.io/npm/v/snapmcp?style=flat&color=%2300d4aa)](https://www.npmjs.com/package/snapmcp)
+[![CI](https://github.com/reeinharddd/snapmcp/actions/workflows/ci.yml/badge.svg)](https://github.com/reeinharddd/snapmcp/actions/workflows/ci.yml)
 
-![Go](https://img.shields.io/badge/Go-3178C6?style=flat-square&logo=go&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-0EA5E9?style=flat-square&logo=sqlite&logoColor=white)
+Published on [npm](https://www.npmjs.com/package/snapmcp), the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reeinharddd%2Fsnapmcp), [LobeHub](https://lobehub.com/mcp/reeinharddd-snapmcp) and [Glama](https://glama.ai/mcp/servers/reeinharddd/snapmcp). Container image: `ghcr.io/reeinharddd/snapmcp`.
 
-### ORBE — professional experience (Printpack Medical IP)
-Enterprise multi-plant platform for a medical device manufacturer — access control, digital credentials, complaints, and technical documentation for **3,200+ employees across 17 facilities**. Built solo, database to UI. .NET 8 + Angular 19, Clean Architecture + CQRS, **52 tables across 5 schemas (64 EF Core entities)**, multi-factor authentication (QR, PIN, email, LDAP), real-time SignalR updates, Redis caching, Hangfire background jobs, QuestPDF reporting.
+## Selected work
 
-Delivered and ready to operate across all 17 plants (completed and planned modules); it did not reach production deployment because the company lacked the required infrastructure, and the engagement ended there.
+**ORBE — enterprise operations platform** · Printpack Medical, Tijuana (2024–2025) · private IP
+Sole developer. Access control, digital credentials, technical documentation, complaints management and production reporting for a medical-device manufacturer's multi-plant operation.
+.NET 8 · Angular 19 · SQL Server · EF Core · SignalR · Hangfire · Clean Architecture + CQRS · 52 tables across 5 schemas · 64 EF Core entities.
+Delivered and ready to operate across all 17 plants; it did not reach production deployment because the company lacked the required infrastructure and the engagement ended at that point.
 
-![C#](https://img.shields.io/badge/C%23-3178C6?style=flat-square&logo=csharp&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET_8-7C3AED?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-7C3AED?style=flat-square)
-![CQRS](https://img.shields.io/badge/CQRS-7C3AED?style=flat-square)
-![SignalR](https://img.shields.io/badge/SignalR-7C3AED?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-0EA5E9?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+**DOCU — document data platform** · public repo, in development
+Ingests scattered documents, validates them against declarative rules, and publishes the official record only with human confirmation. NestJS · Angular · PostgreSQL · pgvector · Prisma · BullMQ.
 
-*Codebase is Printpack Medical IP — not publicly accessible.*
+**maestro — AI tooling CLI** · private, in development
+Go CLI to manage AI coding tools: providers, models, agents, MCP servers, routing rules and credentials. SQLite-backed.
 
----
+## Stack
 
-## Actively seeking
-Full-Stack / AI tooling roles — remote (Mexico · Pacific Time: UTC-8 / UTC-7 DST). Also open to: AI Engineer, Applied AI Engineer, Forward Deployed Engineer.
+.NET · C# · ASP.NET Core · Angular · TypeScript · SQL Server · PostgreSQL · Go · Docker · GitHub Actions · Linux
 
----
+## Looking for
 
-## Toolbox
-
-**Languages** ![Go](https://img.shields.io/badge/Go-3178C6?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-3178C6?style=flat-square&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3178C6?style=flat-square&logo=python&logoColor=white)
-
-**AI / Protocol** ![MCP](https://img.shields.io/badge/MCP_Protocol-7C3AED?style=flat-square)
-
-**Backend & Architecture** ![.NET](https://img.shields.io/badge/.NET-7C3AED?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-7C3AED?style=flat-square&logo=dotnet&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-7C3AED?style=flat-square) ![CQRS](https://img.shields.io/badge/CQRS-7C3AED?style=flat-square) ![SignalR](https://img.shields.io/badge/SignalR-7C3AED?style=flat-square&logo=dotnet&logoColor=white)
-
-**Frontend** ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-
-**Data** ![SQL Server](https://img.shields.io/badge/SQL_Server-0EA5E9?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-0EA5E9?style=flat-square&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0EA5E9?style=flat-square&logo=redis&logoColor=white)
-
-**Infrastructure** ![Docker](https://img.shields.io/badge/Docker-64748B?style=flat-square&logo=docker&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-64748B?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-64748B?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-## Education
-**Ingeniería en Tecnologías de la Información** — UTT, Mexico (2022–2027, in progress · 9th semester)
-**TSU in Software Development** — UTT, Mexico (completed early 2025)
-
----
-
-## Connect
-[Portfolio](https://landing-kappa-ecru.vercel.app) · [LinkedIn](https://www.linkedin.com/in/erik-beltran-dev/) · [Email](mailto:beltraberik@gmail.com)
+Remote software engineering and AI-tooling roles — US, Mexico and LATAM · Pacific Time.
