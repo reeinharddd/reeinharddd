@@ -6,7 +6,7 @@ Tijuana, Baja California, Mexico · Pacific Time (UTC-8) · Spanish (native) · 
 
 I build AI tools for everyday people — tools you can run on your own hardware and actually understand. I'm a software engineer in Tijuana: .NET, TypeScript, Go and MCP servers, tested and documented in the open.
 
-**Portfolio:** https://erik-beltran.vercel.app · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
+**Portfolio:** https://erik-beltran.vercel.app — case studies for [snapmcp](https://github.com/reeinharddd/snapmcp), [DOCU](https://github.com/reeinharddd/docu) and ORBE · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
 
 ---
 
@@ -30,9 +30,6 @@ Delivered and ready to operate across all 17 plants; it did not reach production
 
 **DOCU — document data platform** · public repo, in development
 Ingests scattered documents, validates them against declarative rules, and publishes the official record only with human confirmation. NestJS · Angular · PostgreSQL · pgvector · Prisma · BullMQ.
-
-**maestro — AI tooling CLI** · private, in development
-Go CLI to manage AI coding tools: providers, models, agents, MCP servers, routing rules and credentials. SQLite-backed.
 
 ## Stack
 
