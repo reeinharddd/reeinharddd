@@ -6,7 +6,7 @@ Tijuana, Baja California, Mexico · Pacific Time (UTC-8) · Spanish (native) · 
 
 I build AI tools for everyday people — tools you can run on your own hardware and actually understand. I focus on MCP servers, document workflows, and full-stack web systems — tested and documented clearly.
 
-**Portfolio:** https://erik-beltran.vercel.app — case studies for [snapmcp](https://github.com/reeinharddd/snapmcp), [DOCU](https://github.com/reeinharddd/docu) and ORBE · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
+**Portfolio:** https://erik-beltran.vercel.app — case studies for [snapmcp](https://github.com/reeinharddd/snapmcp), DOCU (private) and ORBE (private) · **LinkedIn:** https://www.linkedin.com/in/erik-beltran-dev/ · **Email:** beltraberik@gmail.com
 
 ---
 
@@ -24,7 +24,7 @@ Published on [npm](https://www.npmjs.com/package/snapmcp) (1.2k+ downloads/month
 
 ## Selected work
 
-**DOCU — document data platform** · team project, in active development
+**DOCU — document data platform** · private repo, team project, in active development
 Ingests scattered documents, validates them against declarative rules, and publishes the official record only with human confirmation. Majority of backend, data, and orchestration commits (~85%). NestJS · Angular · PostgreSQL · pgvector · Prisma · BullMQ.
 
 **ORBE — internal operations platform** · Printpack Medical, Tijuana (2024–2025) · private IP
